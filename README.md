@@ -94,11 +94,13 @@ I build practical AI systems and interactive web experiences. Local models, visu
 
 <ul>
 
+<li><a href="https://github.com/GODOSTROYER/BolRelay">BolRelay — Pushed to BolRelay</a> <sub>(30 Nov 2026)</sub></li>
+
 <li><a href="https://github.com/boykopovar/AnyPS5/pull/27272">AnyPS5 — merged: pull request #27272</a> <sub>(28 Nov 2026)</sub></li>
 
 </ul>
 
-<p><sub>Last refreshed 29 Nov 2026 · from public GitHub activity.</sub></p>
+<p><sub>Last refreshed 30 Nov 2026 · from public GitHub activity.</sub></p>
 
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/generated/work-map-mobile-dark.svg">
