@@ -94,11 +94,11 @@ I build practical AI systems and interactive web experiences. Local models, visu
 
 <ul>
 
-<li><a href="https://github.com/boykopovar/AnyPS5/pull/28579">AnyPS5 — opened: pull request #28579</a> <sub>(01 Dec 2026)</sub></li>
+<li><a href="https://github.com/GODOSTROYER/AnyPS5">AnyPS5 — Pushed to AnyPS5</a> <sub>(02 Dec 2026)</sub></li>
 
 </ul>
 
-<p><sub>Last refreshed 01 Dec 2026 · from public GitHub activity.</sub></p>
+<p><sub>Last refreshed 03 Dec 2026 · from public GitHub activity.</sub></p>
 
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/generated/work-map-mobile-dark.svg">
