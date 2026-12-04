@@ -90,21 +90,13 @@ I build practical AI systems and interactive web experiences. Local models, visu
 
 </ul>
 
-<p><strong>Recent public activity</strong></p>
-
-<ul>
-
-<li><a href="https://github.com/GODOSTROYER/AnyPS5">AnyPS5 — Pushed to AnyPS5</a> <sub>(02 Dec 2026)</sub></li>
-
-</ul>
-
-<p><sub>Last refreshed 03 Dec 2026 · from public GitHub activity.</sub></p>
+<p><sub>Last refreshed 04 Dec 2026 · from public GitHub activity.</sub></p>
 
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/generated/work-map-mobile-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/generated/work-map-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/generated/work-map-dark.svg">
-  <img src="assets/generated/work-map-light.svg" width="1200" alt="33 public repositories by primary language: TypeScript: 10, Python: 9, JavaScript: 7, Other languages: 7. One node per repository. Forks, archives, and this profile repository excluded. Repository distribution, not proficiency.">
+  <img src="assets/generated/work-map-light.svg" width="1200" alt="34 public repositories by primary language: Python: 10, TypeScript: 10, JavaScript: 7, Other languages: 7. One node per repository. Forks, archives, and this profile repository excluded. Repository distribution, not proficiency.">
 </picture>
 
 <details>
