@@ -94,11 +94,11 @@ I build practical AI systems and interactive web experiences. Local models, visu
 
 <ul>
 
-<li><a href="https://github.com/GODOSTROYER/turbolink">turbolink — Pushed to turbolink</a> <sub>(03 Dec 2026)</sub></li>
+<li><a href="https://github.com/boykopovar/AnyPS5/pull/28550">AnyPS5 — merged: pull request #28550</a> <sub>(05 Dec 2026)</sub></li>
 
 </ul>
 
-<p><sub>Last refreshed 05 Dec 2026 · from public GitHub activity.</sub></p>
+<p><sub>Last refreshed 06 Dec 2026 · from public GitHub activity.</sub></p>
 
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/generated/work-map-mobile-dark.svg">
