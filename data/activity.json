@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
   "username": "GODOSTROYER",
-  "updated_at": "2026-12-12T18:28:14Z",
+  "updated_at": "2026-12-13T17:57:16Z",
   "repositories": [
     {
       "full_name": "GODOSTROYER/redpool",
       "name": "redpool",
       "updated_at": "2026-12-12T07:56:35Z",
-      "pushed_at": "2026-12-12T07:58:37Z",
+      "pushed_at": "2026-12-12T22:00:37Z",
       "html_url": "https://github.com/GODOSTROYER/redpool",
       "description": "A proxy that normalizes Redfish BMC responses from different vendors and models so clients see one schema",
       "homepage": null,
@@ -63,7 +63,7 @@
       "full_name": "GODOSTROYER/AnyPS5",
       "name": "AnyPS5",
       "updated_at": "2026-12-01T14:41:52Z",
-      "pushed_at": "2026-12-12T06:48:38Z",
+      "pushed_at": "2026-12-13T12:02:06Z",
       "html_url": "https://github.com/GODOSTROYER/AnyPS5",
       "description": "Tool for automatic PS5 executables porting to Linux and Windows",
       "homepage": "https://boykopovar.github.io/AnyPS5/",
@@ -119,7 +119,7 @@
       "full_name": "GODOSTROYER/GODOSTROYER",
       "name": "GODOSTROYER",
       "updated_at": "2026-11-12T12:26:49Z",
-      "pushed_at": "2026-12-11T19:46:25Z",
+      "pushed_at": "2026-12-12T18:28:15Z",
       "html_url": "https://github.com/GODOSTROYER/GODOSTROYER",
       "description": "Arnav Bule | Projects, experiments, and public work",
       "homepage": null,
@@ -660,91 +660,52 @@
   "activity": [
     {
       "type": "PullRequestEvent",
-      "repo": "boykopovar/AnyPS5",
-      "title": "merged: pull request #28569",
-      "url": "https://github.com/boykopovar/AnyPS5/pull/28569",
-      "date": "2026-12-11T14:32:06Z"
+      "repo": "asama-ai-labs/redpool",
+      "title": "merged: pull request #63",
+      "url": "https://github.com/asama-ai-labs/redpool/pull/63",
+      "date": "2026-12-13T05:04:25Z"
     },
     {
       "type": "PullRequestEvent",
-      "repo": "boykopovar/AnyPS5",
-      "title": "merged: pull request #28577",
-      "url": "https://github.com/boykopovar/AnyPS5/pull/28577",
-      "date": "2026-12-11T11:59:41Z"
+      "repo": "asama-ai-labs/redpool",
+      "title": "opened: pull request #63",
+      "url": "https://github.com/asama-ai-labs/redpool/pull/63",
+      "date": "2026-12-12T22:21:58Z"
+    },
+    {
+      "type": "IssuesEvent",
+      "repo": "asama-ai-labs/redpool",
+      "title": "opened: Avoid re-encoding JSON on every Redfish response cache hit",
+      "url": "https://github.com/asama-ai-labs/redpool/issues/62",
+      "date": "2026-12-12T22:01:30Z"
+    },
+    {
+      "type": "PushEvent",
+      "repo": "GODOSTROYER/AnyPS5",
+      "title": "Pushed to AnyPS5",
+      "url": "https://github.com/GODOSTROYER/AnyPS5",
+      "date": "2026-12-12T21:10:57Z"
     },
     {
       "type": "PullRequestEvent",
-      "repo": "GODOSTROYER/zenith",
-      "title": "merged: pull request #107",
-      "url": "https://github.com/GODOSTROYER/zenith/pull/107",
-      "date": "2026-12-10T20:18:42Z"
+      "repo": "asama-ai-labs/redpool",
+      "title": "opened: pull request #61",
+      "url": "https://github.com/asama-ai-labs/redpool/pull/61",
+      "date": "2026-12-12T21:03:46Z"
     },
     {
-      "type": "PullRequestEvent",
-      "repo": "GODOSTROYER/zenith",
-      "title": "opened: pull request #107",
-      "url": "https://github.com/GODOSTROYER/zenith/pull/107",
-      "date": "2026-12-10T19:52:58Z"
-    },
-    {
-      "type": "PullRequestEvent",
-      "repo": "GODOSTROYER/zenith",
-      "title": "merged: pull request #96",
-      "url": "https://github.com/GODOSTROYER/zenith/pull/96",
-      "date": "2026-12-10T19:42:51Z"
-    },
-    {
-      "type": "PullRequestEvent",
-      "repo": "GODOSTROYER/zenith",
-      "title": "merged: pull request #97",
-      "url": "https://github.com/GODOSTROYER/zenith/pull/97",
-      "date": "2026-12-10T19:16:20Z"
+      "type": "IssuesEvent",
+      "repo": "asama-ai-labs/redpool",
+      "title": "opened: HPE ComputerSystem probes PCIe functions for device-only $select queries",
+      "url": "https://github.com/asama-ai-labs/redpool/issues/60",
+      "date": "2026-12-12T21:01:29Z"
     }
   ],
   "contributions": {
-    "total": 2381,
+    "total": 2386,
     "from": "2025-12-07T00:00:00Z",
-    "to": "2026-12-12T23:59:59Z",
+    "to": "2026-12-13T23:59:59Z",
     "weeks": [
-      {
-        "days": [
-          {
-            "date": "2025-12-07",
-            "count": 0,
-            "level": 0
-          },
-          {
-            "date": "2025-12-08",
-            "count": 0,
-            "level": 0
-          },
-          {
-            "date": "2025-12-09",
-            "count": 0,
-            "level": 0
-          },
-          {
-            "date": "2025-12-10",
-            "count": 0,
-            "level": 0
-          },
-          {
-            "date": "2025-12-11",
-            "count": 0,
-            "level": 0
-          },
-          {
-            "date": "2025-12-12",
-            "count": 1,
-            "level": 1
-          },
-          {
-            "date": "2025-12-13",
-            "count": 0,
-            "level": 0
-          }
-        ]
-      },
       {
         "days": [
           {
@@ -2769,6 +2730,15 @@
           {
             "date": "2026-12-12",
             "count": 1,
+            "level": 1
+          }
+        ]
+      },
+      {
+        "days": [
+          {
+            "date": "2026-12-13",
+            "count": 5,
             "level": 1
           }
         ]
