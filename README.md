@@ -94,13 +94,15 @@ I build practical AI systems and interactive web experiences. Local models, visu
 
 <ul>
 
+<li><a href="https://github.com/boykopovar/AnyPS5/pull/28549">AnyPS5 — merged: pull request #28549</a> <sub>(19 Dec 2026)</sub></li>
+
 <li><a href="https://github.com/asama-ai-labs/redpool/pull/83">redpool — opened: pull request #83</a> <sub>(18 Dec 2026)</sub></li>
 
 <li><a href="https://github.com/asama-ai-labs/redpool-fixtures/pull/4">redpool-fixtures — opened: pull request #4</a> <sub>(18 Dec 2026)</sub></li>
 
 </ul>
 
-<p><sub>Last refreshed 19 Dec 2026 · from public GitHub activity.</sub></p>
+<p><sub>Last refreshed 20 Dec 2026 · from public GitHub activity.</sub></p>
 
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/generated/work-map-mobile-dark.svg">
