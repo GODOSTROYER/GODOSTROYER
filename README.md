@@ -94,15 +94,15 @@ I build practical AI systems and interactive web experiences. Local models, visu
 
 <ul>
 
-<li><a href="https://github.com/asama-ai-labs/redpool/issues/88">redpool — opened: Collect an HPE capture with a paged PCIe collection</a> <sub>(21 Dec 2026)</sub></li>
+<li><a href="https://github.com/boykopovar/AnyPS5/pull/28571">AnyPS5 — merged: pull request #28571</a> <sub>(24 Dec 2026)</sub></li>
 
-<li><a href="https://github.com/boykopovar/AnyPS5/pull/28549">AnyPS5 — merged: pull request #28549</a> <sub>(19 Dec 2026)</sub></li>
+<li><a href="https://github.com/asama-ai-labs/redpool/issues/88">redpool — opened: Collect an HPE capture with a paged PCIe collection</a> <sub>(21 Dec 2026)</sub></li>
 
 <li><a href="https://github.com/asama-ai-labs/redpool-fixtures/pull/4">redpool-fixtures — opened: pull request #4</a> <sub>(18 Dec 2026)</sub></li>
 
 </ul>
 
-<p><sub>Last refreshed 23 Dec 2026 · from public GitHub activity.</sub></p>
+<p><sub>Last refreshed 24 Dec 2026 · from public GitHub activity.</sub></p>
 
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/generated/work-map-mobile-dark.svg">
