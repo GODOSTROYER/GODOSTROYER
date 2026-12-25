@@ -90,25 +90,13 @@ I build practical AI systems and interactive web experiences. Local models, visu
 
 </ul>
 
-<p><strong>Recent public activity</strong></p>
-
-<ul>
-
-<li><a href="https://github.com/boykopovar/AnyPS5/pull/28571">AnyPS5 — merged: pull request #28571</a> <sub>(24 Dec 2026)</sub></li>
-
-<li><a href="https://github.com/asama-ai-labs/redpool/issues/88">redpool — opened: Collect an HPE capture with a paged PCIe collection</a> <sub>(21 Dec 2026)</sub></li>
-
-<li><a href="https://github.com/asama-ai-labs/redpool-fixtures/pull/4">redpool-fixtures — opened: pull request #4</a> <sub>(18 Dec 2026)</sub></li>
-
-</ul>
-
-<p><sub>Last refreshed 24 Dec 2026 · from public GitHub activity.</sub></p>
+<p><sub>Last refreshed 25 Dec 2026 · from public GitHub activity.</sub></p>
 
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/generated/work-map-mobile-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/generated/work-map-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/generated/work-map-dark.svg">
-  <img src="assets/generated/work-map-light.svg" width="1200" alt="35 public repositories by primary language: Python: 11, TypeScript: 10, JavaScript: 7, Other languages: 7. One node per repository. Forks, archives, and this profile repository excluded. Repository distribution, not proficiency.">
+  <img src="assets/generated/work-map-light.svg" width="1200" alt="34 public repositories by primary language: Python: 10, TypeScript: 10, JavaScript: 7, Other languages: 7. One node per repository. Forks, archives, and this profile repository excluded. Repository distribution, not proficiency.">
 </picture>
 
 <details>
