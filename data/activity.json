@@ -1,8 +1,36 @@
 {
   "schema_version": 1,
   "username": "GODOSTROYER",
-  "updated_at": "2026-12-27T10:27:49Z",
+  "updated_at": "2026-12-28T11:46:57Z",
   "repositories": [
+    {
+      "full_name": "GODOSTROYER/Oss",
+      "name": "Oss",
+      "updated_at": "2026-12-27T21:12:05Z",
+      "pushed_at": "2026-12-28T06:53:57Z",
+      "html_url": "https://github.com/GODOSTROYER/Oss",
+      "description": null,
+      "homepage": null,
+      "language": null,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "full_name": "GODOSTROYER/morning-read",
+      "name": "morning-read",
+      "updated_at": "2026-12-27T21:09:59Z",
+      "pushed_at": "2026-12-27T20:43:57Z",
+      "html_url": "https://github.com/GODOSTROYER/morning-read",
+      "description": "Reference implementation of a career agent's morning read: constraint-aware job matching with calibrated abstention and grounded reasons",
+      "homepage": null,
+      "language": null,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "archived": false,
+      "fork": false
+    },
     {
       "full_name": "GODOSTROYER/redpool-fixtures",
       "name": "redpool-fixtures",
@@ -77,7 +105,7 @@
       "full_name": "GODOSTROYER/zenith",
       "name": "zenith",
       "updated_at": "2026-11-26T22:06:52Z",
-      "pushed_at": "2026-12-25T08:07:28Z",
+      "pushed_at": "2026-12-28T00:45:53Z",
       "html_url": "https://github.com/GODOSTROYER/zenith",
       "description": "Local-first deployment and operations platform: one typed manifest behind a system map, source view, REST API and agent, with priced plans, streaming deploys and Terraform export.",
       "homepage": "https://orrery-three-kappa.vercel.app",
@@ -119,7 +147,7 @@
       "full_name": "GODOSTROYER/GODOSTROYER",
       "name": "GODOSTROYER",
       "updated_at": "2026-11-12T12:26:49Z",
-      "pushed_at": "2026-12-26T10:14:07Z",
+      "pushed_at": "2026-12-27T10:27:51Z",
       "html_url": "https://github.com/GODOSTROYER/GODOSTROYER",
       "description": "Arnav Bule | Projects, experiments, and public work",
       "homepage": null,
@@ -663,21 +691,7 @@
       "repo": "GODOSTROYER/zenith",
       "title": "Pushed to zenith",
       "url": "https://github.com/GODOSTROYER/zenith",
-      "date": "2026-12-25T08:06:24Z"
-    },
-    {
-      "type": "PullRequestEvent",
-      "repo": "GODOSTROYER/zenith",
-      "title": "merged: pull request #127",
-      "url": "https://github.com/GODOSTROYER/zenith/pull/127",
-      "date": "2026-12-25T05:41:08Z"
-    },
-    {
-      "type": "PullRequestEvent",
-      "repo": "GODOSTROYER/zenith",
-      "title": "opened: pull request #127",
-      "url": "https://github.com/GODOSTROYER/zenith/pull/127",
-      "date": "2026-12-25T05:19:53Z"
+      "date": "2026-12-27T20:23:18Z"
     },
     {
       "type": "PushEvent",
@@ -688,9 +702,9 @@
     }
   ],
   "contributions": {
-    "total": 2408,
-    "from": "2025-12-21T00:00:00Z",
-    "to": "2026-12-27T23:59:59Z",
+    "total": 2414,
+    "from": "2025-12-28T00:00:00Z",
+    "to": "2026-12-28T23:59:59Z",
     "weeks": [
       {
         "days": [
@@ -2705,12 +2719,12 @@
           },
           {
             "date": "2026-12-24",
-            "count": 7,
+            "count": 9,
             "level": 1
           },
           {
             "date": "2026-12-25",
-            "count": 7,
+            "count": 11,
             "level": 1
           },
           {
@@ -2724,6 +2738,11 @@
         "days": [
           {
             "date": "2026-12-27",
+            "count": 1,
+            "level": 1
+          },
+          {
+            "date": "2026-12-28",
             "count": 0,
             "level": 0
           }
