@@ -94,13 +94,13 @@ I build practical AI systems and interactive web experiences. Local models, visu
 
 <ul>
 
-<li><a href="https://github.com/GODOSTROYER/Oss">Oss — Pushed to Oss</a> <sub>(28 Dec 2026)</sub></li>
+<li><a href="https://github.com/GODOSTROYER/Oss">Oss — Pushed to Oss</a> <sub>(29 Dec 2026)</sub></li>
 
 <li><a href="https://github.com/GODOSTROYER/AnyPS5">AnyPS5 — Pushed to AnyPS5</a> <sub>(24 Dec 2026)</sub></li>
 
 </ul>
 
-<p><sub>Last refreshed 29 Dec 2026 · from public GitHub activity.</sub></p>
+<p><sub>Last refreshed 30 Dec 2026 · from public GitHub activity.</sub></p>
 
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/generated/work-map-mobile-dark.svg">
